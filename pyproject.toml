@@ -46,6 +46,9 @@ dependencies = [
     "prov >= 3.1.0, < 4"
 ]
 
+[project.optional-dependencies]
+globus = ["globus-sdk >= 4, < 5"]
+
 [project.urls]
 Source = "https://github.com/ornladios/hpc-campaign"
 Tracker = "https://github.com/ornladios/hpc-campaign/issues"
